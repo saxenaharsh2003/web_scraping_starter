@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# Virtual env
+venv/
+*.egg-info/
+
+# Data & logs
+data/raw/
+logs/
